@@ -1,0 +1,3 @@
+[The Urgency of Digital versus Conventional Community Services; Indonesia as Development Country (The Mid of Pandemic and Sustainable Development)](http://hdl.handle.net/10535/10753)Welcome to the The-Urgency-of-Digital-versus-Conventional-Community-Services-Indonesia-as-Development-Country-The wiki!
+https://dlc.dlib.indiana.edu/dlc/handle/10535/10753
+https://www.researchgate.net/deref/http%3A%2F%2Fdx.doi.org%2F10.13140%2FRG.2.2.15397.52969?_sg%5B0%5D=dW3TCUjUq7fsmTMXN-oRm4ZYm_ja3x1RVnL_g3HUVuz6zNhJKw3hEJwEFWRv5K-Xff0rJTOjSRCBmZYroOK4UnHk0g.ZmKoYPpEs5ugptEjBUFvqRq8g6Cpf7E31YAGiCVwlr2qK9EhzOA6fMTDQAM8_9wI7K-QeZwy1oEd0t1bl0unVw
